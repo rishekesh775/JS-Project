@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analysis History - ResumeFit</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard-container">
+
+    <aside class="sidebar">
+        <h2>ResumeFit</h2>
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="myresume.html">My Resume</a>
+            <a href="job-description.html">Job Description</a>
+            <a href="analysis.html">Resume Analysis</a>
+            <a href="suggestion.html">Skill Suggestions</a>
+            <a href="job-discovery.html">Job Discovery</a>
+            <a href="history.html" class="active">Analysis History</a>
+        </nav>
+    </aside>
+
+    <div class="main">
+        <h1>Analysis History</h1>
+        <p>View your previous resume analyses.</p>
+
+        <div class="history-controls">
+            <input type="text" id="searchHistory"
+                   placeholder="Search company or role">
+
+            <select id="filterRole">
+                <option value="all">All Roles</option>
+            </select>
+
+            <select id="sortHistory">
+                <option value="newest">Newest First</option>
+                <option value="oldest">Oldest First</option>
+                <option value="highest">Highest Match</option>
+                <option value="lowest">Lowest Match</option>
+            </select>
+        </div>
+
+        <div id="historyList"></div>
+
+    </div>
+</div>
+
+<script src="js/history.js"></script>
+</body>
+</html>

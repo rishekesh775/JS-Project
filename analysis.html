@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Analysis - ResumeFit</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>ResumeFit</h2>
+    <p class="menu-title">MENU</p>
+
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="myresume.html">My Resume</a>
+        <a href="job-description.html">Job Description</a>
+        <a class="active" href="analysis.html">Resume Analysis</a>
+        <a href="suggestion.html">Skill Suggestions</a>
+        <a href="job-discovery.html">Job Discovery</a>
+        <a href="history.html">Analysis History</a>
+    </nav>
+</div>
+
+<div class="main">
+
+    <header>
+        <div>
+            <h1>Resume Analysis</h1>
+            <p>Compare your skills with job requirements.</p>
+        </div>
+    </header>
+
+    <section class="resume_card">
+
+        <h2>Analyze Your Resume</h2>
+
+        <form id="analysisForm">
+
+            <label>Select Saved Job</label>
+            <select id="jobSelect" class="analysisForm" required>
+                <option value="">Select a job</option>
+            </select>
+
+            <button type="submit">Analyze Resume</button>
+
+        </form>
+
+    </section>
+
+    <section id="resultSection" class="recent-section" hidden>
+
+        <h2>Analysis Results</h2>
+
+        <div class="result_card">
+            <h1 id="matchScore">0%</h1>
+            <p>Skill Match Percentage</p>
+            <div class="progress-track">
+                <div id="progressBar" class="progress-bar"></div>
+            </div>
+        </div>
+
+        <div class="skill-grid">
+
+            <div class="skill-box">
+                <h3>Matching Skills</h3>
+                <div id="matchingSkills"></div>
+            </div>
+
+            <div class="skill-box">
+                <h3>Missing Skills</h3>
+                <div id="missingSkills"></div>
+            </div>
+
+            <div class="skill-box">
+                <h3>Additional Skills</h3>
+                <div id="additionalSkills"></div>
+            </div>
+
+        </div>
+
+        <button id="saveAnalysis">Save Analysis</button>
+        <a href="suggestion.html">
+            <button type="button">View Skill Suggestions</button>
+        </a>
+
+    </section>
+
+    <div id="analysisMessage"></div>
+
+</div>
+
+<script type="module" src="js/analysis.js"></script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>ResumeFit</h2>
+    <p class="menu_title">MENU</p>
+
+    <nav>
+        <a class="active" href="dashboard.html">Dashboard</a>
+        <a href="myresume.html">My Resume</a>
+        <a href="job-description.html">Job Description</a>
+        <a href="analysis.html">Resume Analysis</a>
+        <a href="suggestion.html">Skill Suggestions</a>
+        <a href="job-discovery.html">Job Discovery</a>
+        <a href="history.html">Analysis History</a>
+    </nav>
+
+    <div class="sidebar_bottom">
+        <p>ResumeFit</p>
+        <small>Career Companion</small>
+    </div>
+</div>
+
+<div class="main">
+
+    <header>
+        <div>
+            <h1>Dashboard</h1>
+            <p>Welcome! Let's find your perfect job match.</p>
+        </div>
+        <div class="clock" id="clock">--:--:--</div>
+    </header>
+
+    <section class="cards">
+        <div class="card">
+            <p>Total Analyses</p>
+            <h2 id="totalAnalyses">0</h2>
+        </div>
+
+        <div class="card">
+            <p>Latest Match</p>
+            <h2 id="latestMatch">0%</h2>
+        </div>
+
+        <div class="card">
+            <p>Best Match</p>
+            <h2 id="bestMatch">0%</h2>
+        </div>
+
+        <div class="card">
+            <p>Saved Jobs</p>
+            <h2 id="savedJobsCount">0</h2>
+        </div>
+    </section>
+
+    <section class="welcome_card">
+        <div>
+            <p class="tag">YOUR CAREER COMPANION</p>
+            <h2>Find your skill gaps.<br>Grow your career.</h2>
+            <p>Compare your skills with job requirements<br>
+            and discover what you need to learn.</p>
+
+            <button id="startBtn">Start Analysis</button>
+        </div>
+    </section>
+
+    <section class="recent">
+        <h2>Recent Analyses</h2>
+        <div id="recentanalyses" class="recent_box">
+            <p>No analyses yet.</p>
+            <p>Start by comparing your resume with a job description!</p>
+        </div>
+    </section>
+
+  </div>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

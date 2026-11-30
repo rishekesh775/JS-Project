@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Description</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>ResumeFit</h2>
+    <p class="menu_title">MENU</p>
+
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="myresume.html">My Resume</a>
+        <a class="active" href="job-description.html">Job Description</a>
+        <a href="analysis.html">Resume Analysis</a>
+        <a href="suggestion.html">Skill Suggestions</a>
+        <a href="job-discovery.html">Job Discovery</a>
+        <a href="history.html">Analysis History</a>
+    </nav>
+</div>
+
+<div class="main">
+
+    <header>
+        <div>
+            <h1>Job Description</h1>
+            <p>Add the job details you want to match with your resume.</p>
+        </div>
+    </header>
+
+    <section class="resume_card">
+
+        <form id="jobform">
+
+    <div class="form_group">
+        <label>Company Name</label>
+        <input type="text" id="company"
+            placeholder="Company name" required>
+    </div>
+
+    <div class="form_group">
+        <label>Job Role</label>
+        <input type="text" id="role"
+            placeholder="Frontend Developer" required>
+    </div>
+
+    <div class="form_group">
+        <label>Job Location</label>
+        <input type="text" id="location"
+            placeholder="Chennai / Remote" required>
+    </div>
+
+    <div class="form_group">
+        <label>Job Type</label>
+        <select id="jobType">
+            <option value="Internship">Internship</option>
+            <option value="Full-time">Full-time</option>
+            <option value="Part-time">Part-time</option>
+        </select>
+    </div>
+
+    <div class="form_group full-width">
+        <label>Required Skills</label>
+        <textarea id="requiredSkills"
+            placeholder="HTML, CSS, JavaScript, React"
+            required></textarea>
+    </div>
+
+    <div class="form_group full-width">
+        <label>Job Description</label>
+        <textarea id="description"
+            placeholder="Paste the complete job description here"
+            required></textarea>
+    </div>
+
+    <div class="form_group full-width">
+        <button type="submit">Save Job</button>
+    </div>
+
+</form>
+
+    </section>
+
+    <section class="recent">
+        <h2>Saved Jobs</h2>
+        <div id="savedJobsList" class="recent_box">
+            No saved jobs yet.
+        </div>
+    </section>
+
+</div>
+
+<script src="js/jobs.js"></script>
+</body>
+</html>

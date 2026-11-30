@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Discovery - ResumeFit</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard-container">
+
+    <aside class="sidebar">
+        <h2>ResumeFit</h2>
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="myresume.html">My Resume</a>
+            <a href="job-description.html">Job Description</a>
+            <a href="analysis.html">Resume Analysis</a>
+            <a href="suggestion.html">Skill Suggestions</a>
+            <a class="active" href="job-discovery.html">Job Discovery</a>
+            <a href="history.html">Analysis History</a>
+        </nav>
+    </aside>
+
+    <div class="main">
+        <h1>Job Discovery</h1>
+        <p>Find remote jobs using your preferred job title.</p>
+
+        <div class="job-search-box">
+            <input type="text" id="jobSearch"
+                   placeholder="Example: JavaScript Developer">
+
+            <button id="searchBtn">Search Jobs</button>
+        </div>
+
+        <p id="jobMessage"></p>
+
+        <div id="jobResults"></div>
+    </div>
+
+</div>
+
+<script type="module" src="js/discovery.js"></script>
+</body>
+</html>
